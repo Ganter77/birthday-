@@ -35,7 +35,8 @@
 
     if (id === "surprise") setStage(1);
     if (id === "message") resetLetter();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
   }
 
   function setStage(number) {
