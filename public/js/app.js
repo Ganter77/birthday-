@@ -58,6 +58,29 @@
     if (openButton) openButton.hidden = false;
     if (closeButton) closeButton.hidden = true;
     if (hint) hint.hidden = false;
+    if (openButton) openButton.setAttribute("aria-expanded", "false");
+    if (scene) {
+      scene.setAttribute("aria-pressed", "false");
+      scene.setAttribute("role", "button");
+    }
+  }
+
+  function openLetter() {
+    const paper = document.getElementById("letterPaper");
+    const scene = document.getElementById("letterScene");
+    const openButton = document.getElementById("openLetter");
+    const closeButton = document.getElementById("closeLetter");
+    const hint = document.getElementById("letterHint");
+    if (!paper || paper.classList.contains("is-open")) return;
+    paper.classList.add("is-open");
+    scene?.classList.add("is-open");
+    if (openButton) {
+      openButton.hidden = true;
+      openButton.setAttribute("aria-expanded", "true");
+    }
+    if (closeButton) closeButton.hidden = false;
+    if (hint) hint.hidden = true;
+    scene?.setAttribute("aria-pressed", "true");
   }
 
   document.addEventListener("click", (event) => {
@@ -73,6 +96,12 @@
       return;
     }
 
+    const letterTrigger = event.target.closest("[data-letter-open]");
+    if (letterTrigger) {
+      openLetter();
+      return;
+    }
+
     const heartButton = event.target.closest("[data-heart]");
     if (heartButton) {
       heartButton.classList.toggle("is-loved");
@@ -80,15 +109,15 @@
     }
   });
 
-  document.getElementById("openLetter")?.addEventListener("click", () => {
-    document.getElementById("letterPaper")?.classList.add("is-open");
-    document.getElementById("letterScene")?.classList.add("is-open");
-    document.getElementById("openLetter").hidden = true;
-    document.getElementById("closeLetter").hidden = false;
-    document.getElementById("letterHint").hidden = true;
-  });
-
   document.getElementById("closeLetter")?.addEventListener("click", resetLetter);
+
+  document.getElementById("letterScene")?.addEventListener("keydown", (event) => {
+    if (event.target !== event.currentTarget) return;
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openLetter();
+    }
+  });
 
   window.addEventListener("popstate", (event) => {
     const id = event.state?.screen || "home";

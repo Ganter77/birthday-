@@ -153,7 +153,7 @@
         <div class="small-heart-rule"><span></span>♡<span></span></div>
       </div>
 
-      <div class="letter-scene" id="letterScene">
+      <div class="letter-scene" id="letterScene" data-letter-open role="button" tabindex="0" aria-label="Open the letter">
         <div class="envelope-back"></div>
         <div class="letter-paper" id="letterPaper" dir="rtl" lang="ar">
           <div class="paper-heart">♡</div>
@@ -164,9 +164,9 @@
         <div class="envelope-front"><span class="envelope-fold"></span><span class="envelope-seal">♡</span></div>
         <div class="envelope-bow" aria-hidden="true">⌘</div>
       </div>
-      <button class="primary-button letter-open-button" id="openLetter" type="button">Open your letter <span class="button-arrow">›</span></button>
+      <button class="primary-button letter-open-button" id="openLetter" data-letter-open type="button" aria-controls="letterPaper" aria-expanded="false">Open your letter <span class="button-arrow">›</span></button>
       <p class="letter-hint" id="letterHint">tap to unfold a little note from me</p>
-      <button class="soft-button letter-close-button" id="closeLetter" type="button" hidden>Fold the letter</button>
+      <button class="soft-button letter-close-button" id="closeLetter" type="button" aria-controls="letterPaper" hidden>Fold the letter</button>
     </section>
 
     <!-- FLOWERS -->
