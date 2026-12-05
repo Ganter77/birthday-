@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+.netlify/
+birthday-gift-qr.png
+__pycache__/

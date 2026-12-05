@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff3ef">
+  <meta name="description" content="A little birthday gift, made with love.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Happy Birthday ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Dancing+Script:wght@500;600;700&family=Lato:wght@400;700;900&family=Playfair+Display:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+  <main class="app-shell" id="appShell">
+    <!-- HOME -->
+    <section class="screen screen-home is-active" id="home" data-screen="home" aria-label="Birthday welcome">
+      <div class="home-flower home-flower-top" aria-hidden="true"></div>
+      <div class="home-flower home-flower-bottom" aria-hidden="true"></div>
+      <button class="heart-button home-heart" type="button" data-heart aria-label="Send a little heart">♡</button>
+
+      <div class="home-content">
+        <div class="heart-divider"><span></span><b>♡</b><span></span></div>
+        <p class="tiny-kicker">A LITTLE SOMETHING FOR YOU</p>
+        <h1 class="birthday-title"><span>happy</span><span>birthday</span></h1>
+        <div class="title-underline"></div>
+        <p class="made-by">made by your big boy</p>
+        <button class="primary-button home-cta" type="button" data-go="gifts">
+          <span class="button-gift-icon" aria-hidden="true">✧</span>
+          <span>click here to see your gifts</span>
+          <span class="button-arrow" aria-hidden="true">›</span>
+        </button>
+        <p class="home-footnote">with love, just for you <span>♡</span></p>
+      </div>
+    </section>
+
+    <!-- GIFT MENU -->
+    <section class="screen screen-menu" id="gifts" data-screen="gifts" aria-label="Choose your gift" aria-hidden="true">
+      <div class="screen-topbar">
+        <button class="round-back" type="button" data-go="home" aria-label="Back to home"><span>‹</span></button>
+        <button class="heart-button" type="button" data-heart aria-label="Send a little heart">♡</button>
+      </div>
+      <div class="menu-heading">
+        <div class="heart-divider"><span></span><b>♡</b><span></span></div>
+        <p class="tiny-kicker">MADE WITH LOVE</p>
+        <h2 class="display-title">Choose your gift</h2>
+        <p class="subtitle">What would you like to see?</p>
+        <div class="small-heart-rule"><span></span>♡<span></span></div>
+      </div>
+
+      <div class="gift-list">
+        <button class="gift-option gift-surprise" type="button" data-go="surprise">
+          <span class="gift-option-icon icon-present" aria-hidden="true">
+            <svg viewBox="0 0 64 64" role="img"><path d="M9 27h46v30H9zM6 21h52v10H6zM32 21v36M32 21C13 21 11 5 22 5c7 0 10 9 10 16Zm0 0C51 21 53 5 42 5c-7 0-10 9-10 16Z"/></svg>
+          </span>
+          <span class="gift-option-copy"><strong>Surprise</strong><small>A little surprise for you</small></span>
+          <span class="option-chevron" aria-hidden="true">›</span>
+          <span class="option-sparkle" aria-hidden="true">✦</span>
+        </button>
+
+        <button class="gift-option gift-message" type="button" data-go="message">
+          <span class="gift-option-icon icon-letter" aria-hidden="true">
+            <svg viewBox="0 0 64 64" role="img"><rect x="6" y="12" width="52" height="40" rx="7"/><path d="m9 17 23 19 23-19"/><path d="M32 29c-7-7-14 3-7 9l7 6 7-6c7-6 0-16-7-9Z"/></svg>
+          </span>
+          <span class="gift-option-copy"><strong>Message</strong><small>A few words from my heart</small></span>
+          <span class="option-chevron" aria-hidden="true">›</span>
+          <span class="option-sparkle" aria-hidden="true">♡</span>
+        </button>
+
+        <button class="gift-option gift-flowers" type="button" data-go="flowers">
+          <span class="gift-option-icon icon-flower" aria-hidden="true">
+            <svg viewBox="0 0 64 64" role="img"><path d="M32 28c-13-17-24-5-12 5-18 4-12 19 5 12 0 18 15 18 14 0 17 8 23-7 6-12 12-11 1-23-13-5Z"/><circle cx="32" cy="32" r="7"/><path d="M32 39c0 12-9 16-17 19M32 42c5 8 12 12 18 15"/></svg>
+          </span>
+          <span class="gift-option-copy"><strong>Flowers</strong><small>A bouquet just for you</small></span>
+          <span class="option-chevron" aria-hidden="true">›</span>
+          <span class="option-sparkle" aria-hidden="true">✿</span>
+        </button>
+      </div>
+      <p class="menu-footer">take your time, there's no rush <span>♡</span></p>
+    </section>
+
+    <!-- SURPRISE -->
+    <section class="screen screen-surprise" id="surprise" data-screen="surprise" aria-label="Surprise gift" aria-hidden="true">
+      <div class="screen-topbar">
+        <button class="round-back" type="button" data-go="gifts" aria-label="Back to gifts"><span>‹</span></button>
+        <button class="heart-button" type="button" data-heart aria-label="Send a little heart">♡</button>
+      </div>
+      <div class="page-heading compact-heading">
+        <div class="heart-divider"><span></span><b>♡</b><span></span></div>
+        <h2 class="display-title">Surprise</h2>
+        <p class="subtitle">Open the gift and discover something special...</p>
+      </div>
+
+      <div class="surprise-stage is-current" data-stage="1">
+        <div class="gift-image-wrap">
+          <div class="gift-image-glow"></div>
+          <img src="./assets/gift-box.jpg" alt="A pink gift box tied with a burgundy ribbon" class="gift-image">
+        </div>
+        <button class="primary-button surprise-open" type="button" data-stage-next="2">
+          <span aria-hidden="true">✧</span> Open your surprise <span class="button-arrow" aria-hidden="true">›</span>
+        </button>
+        <p class="script-note">a little surprise just for you...</p>
+      </div>
+
+      <div class="surprise-stage" data-stage="2" hidden>
+        <div class="open-gift-art" aria-hidden="true">
+          <div class="gift-glow-orb"></div>
+          <div class="gift-lid"><span class="lid-ribbon"></span><span class="lid-bow">∞</span></div>
+          <div class="gift-box-base"><span class="box-ribbon"></span></div>
+          <div class="birthday-card-pop"><b>Happy Birthday!</b><span>♡</span></div>
+          <i class="floating-heart h-one">♥</i><i class="floating-heart h-two">♥</i><i class="floating-heart h-three">♥</i>
+        </div>
+        <div class="reveal-copy">
+          <h3>Today is all about you</h3>
+          <p>May all your dreams come true, and may happiness always find its way to you. ♡</p>
+        </div>
+        <div class="stage-actions">
+          <button class="soft-button" type="button" data-stage-next="1">Back</button>
+          <button class="primary-button" type="button" data-stage-next="3">Continue <span class="button-arrow">›</span></button>
+        </div>
+      </div>
+
+      <div class="surprise-stage final-stage" data-stage="3" hidden>
+        <div class="final-heart-art" aria-hidden="true"><span>♡</span></div>
+        <p class="final-intro">a little something from my heart</p>
+        <div class="final-message">
+          <p>You make life brighter, my days happier, and my heart full of love. ♡</p>
+          <h3>Happy Birthday, my girl!</h3>
+          <p>I hope this year brings you more joy, success and everything you love.</p>
+          <div class="forever-line">Forever Yours <span>♡</span></div>
+        </div>
+        <button class="soft-button return-gifts" type="button" data-go="gifts">Back to your gifts</button>
+      </div>
+      <div class="stage-dots" aria-label="Surprise progress"><span class="active"></span><span></span><span></span></div>
+    </section>
+
+    <!-- MESSAGE -->
+    <section class="screen screen-message" id="message" data-screen="message" aria-label="A special message" aria-hidden="true">
+      <div class="screen-topbar">
+        <button class="round-back" type="button" data-go="gifts" aria-label="Back to gifts"><span>‹</span></button>
+        <button class="heart-button" type="button" data-heart aria-label="Send a little heart">♡</button>
+      </div>
+      <div class="page-heading message-heading">
+        <div class="mail-icon" aria-hidden="true">✉</div>
+        <h2 class="display-title">A Special Message</h2>
+        <p class="subtitle">Just for you...</p>
+        <div class="small-heart-rule"><span></span>♡<span></span></div>
+      </div>
+
+      <div class="letter-scene" id="letterScene">
+        <div class="envelope-back"></div>
+        <div class="letter-paper" id="letterPaper" dir="rtl" lang="ar">
+          <div class="paper-heart">♡</div>
+          <p>أشتقت ليك يا كتكوتة،<br>لي كل تفاصيلك.<br>لي نبرة صوتك الكيوت ديك،<br>لي ضحكتك، لي عتابك،<br>لي سهراتنا مع بعض.</p>
+          <p>ان شاء الله تكوني بخير،<br>و كل حاجة تجيك زي ما بتتمنيها.</p>
+          <div class="arabic-signature" dir="ltr">3боdy <span>♡</span></div>
+        </div>
+        <div class="envelope-front"><span class="envelope-fold"></span><span class="envelope-seal">♡</span></div>
+        <div class="envelope-bow" aria-hidden="true">⌘</div>
+      </div>
+      <button class="primary-button letter-open-button" id="openLetter" type="button">Open your letter <span class="button-arrow">›</span></button>
+      <p class="letter-hint" id="letterHint">tap to unfold a little note from me</p>
+      <button class="soft-button letter-close-button" id="closeLetter" type="button" hidden>Fold the letter</button>
+    </section>
+
+    <!-- FLOWERS -->
+    <section class="screen screen-flowers" id="flowers" data-screen="flowers" aria-label="A bouquet of flowers" aria-hidden="true">
+      <div class="screen-topbar">
+        <button class="round-back" type="button" data-go="gifts" aria-label="Back to gifts"><span>‹</span></button>
+        <button class="heart-button" type="button" data-heart aria-label="Send a little heart">♡</button>
+      </div>
+      <div class="page-heading flowers-heading">
+        <div class="heart-divider"><span></span><b>♡</b><span></span></div>
+        <h2 class="display-title">A Bouquet<br>of Flowers</h2>
+        <p class="subtitle">Just for you...</p>
+      </div>
+      <div class="bouquet-frame">
+        <div class="bouquet-glow"></div>
+        <img src="./assets/chrysanthemum-bouquet.jpg" alt="A generous bouquet of white and deep pink chrysanthemums wrapped in blush pink paper" class="bouquet-image">
+        <div class="bouquet-ribbon">♡</div>
+      </div>
+      <p class="flower-dedication">A little bouquet to brighten your day.<br>May it bring a smile as lovely as yours. <span>♡</span></p>
+      <button class="soft-button flowers-return" type="button" data-go="gifts">Back to your gifts</button>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+</body>
+</html>
